@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-bg: #0b0b0b;
+    --header-font: 'Bebas Neue',
+        serif;
+    --body-font: 'Poppins', san-serif;
+    --sub_text: #8D8275;
+
+    --orange: #FB7100;
+    --dark-orange: #DE3C00;
+    --dark-Text: #150804;
+}
+
+body {
+    background: var(--main-bg);
+    color: white;
+    font-family: var(--body-font);
+    display: flex;
+    flex-direction: column;
+    border: 1px solid white;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--header-font)
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.prm_btn {
+    width: max-content;
+    gap: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: linear-gradient(100.64deg, var(--orange) 6.72%, var(--dark-orange) 84.64%);
+    color: var(--dark-Text);
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 10%;
+    border: 3px solid var(--orange);
+}
+
+.sec_btn {
+    width: max-content;
+    gap: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: 3px solid var(--orange);
+    background: transparent;
+    color: var(--orange);
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 10%;
+}
+
+
+/* main header  css*/
+.main_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 5%;
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    z-index: 999;
+}
+
+.main_header div:nth-child(1) {
+    /* border: 1px solid white; */
+    flex-basis: 25%;
+}
+
+.main_header div:nth-child(2) {
+    flex-basis: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main_header div:nth-child(3) {
+    /* border: 1px solid white; */
+    display: flex;
+    justify-content: end;
+    flex-basis: 25%;
+}
+
+
+.main_header .logo {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.main_header .logo .main {
+    font-family: var(--header-font);
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 10%;
+    background: linear-gradient(100.64deg, var(--orange) 6.72%, var(--dark-orange) 84.64%);
+    color: transparent;
+    background-clip: text;
+}
+
+.main_header .logo .sub {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 10%;
+    color: var(--sub_text);
+}
+
+
+.main_header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+
+.main_header a {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--sub_text);
+    text-transform: uppercase;
+
+}
+
+/* hero section css */
+.hero_section {
+    padding-top: 18vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background: url('./assets/banner_img.png');
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+}
+
+.hero_section .heading span {
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 40%;
+    color: var(--orange);
+}
+
+.hero_section h1 {
+    font-size: 150px;
+    line-height: 100%;
+    letter-spacing: 20%;
+    margin: 20px 0px;
+}
+
+
+.hero_section .heading h2 {
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 40%;
+    color: var(--sub_text);
+}
+
+
+.hero_section .divider {
+    margin: 28px auto;
+}
+
+.hero_section p {
+    font-size: 16px;
+    margin: 6px 0px;
+}
+
+.hero_section div>span {
+    color: var(--sub_text);
+    text-transform: capitalize;
+    font-size: 14px;
+}
+
+.hero_section .hero_cta {
+    display: flex;
+    gap: 30px;
+    margin: 50px 0px;
+}
